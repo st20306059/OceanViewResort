@@ -1,0 +1,5 @@
+# Created at 2026-03-06T17:20:42.877
+Boot Manifest-JAR contains absolute paths in classpath 'I:\#Bsc.SE\#1stSemAssignments\AdavancedOOP\OceanViewResort\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
